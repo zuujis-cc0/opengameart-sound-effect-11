@@ -1,0 +1,239 @@
+<?xml version="1.0" standalone="no" ?>
+<!DOCTYPE project PUBLIC "-//audacityproject-1.3.0//DTD//EN" "http://audacity.sourceforge.net/xml/audacityproject-1.3.0.dtd" >
+<project xmlns="http://audacity.sourceforge.net/xml/" projname="hitA_data" version="1.3.0" audacityversion="2.0.3" sel0="0.0368253968" sel1="0.0368253968" vpos="0" h="0.0000000000" zoom="162.9640253780" rate="44100.0">
+	<tags>
+		<tag name="ALBUM" value="CC0"/>
+		<tag name="ARTIST" value="Rick Hoppmann - www.tinyworlds.org"/>
+		<tag name="TITLE" value="Die"/>
+	</tags>
+	<wavetrack name="Tonspur" channel="0" linked="1" mute="0" solo="0" height="150" minimized="0" isSelected="1" rate="44100" gain="1.0" pan="0.0">
+		<waveclip offset="0.00000000">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="118133">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000005.au" len="65488" min="-0.777481" max="0.501327" rms="0.065153"/>
+				</waveblock>
+				<waveblock start="65488">
+					<simpleblockfile filename="e0000b3c.au" len="52645" min="-0.375302" max="0.416336" rms="0.044487"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+		<waveclip offset="2.67875760">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="30038">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000b44.au" len="30038" min="-0.805875" max="0.897448" rms="0.10438"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+	</wavetrack>
+	<wavetrack name="Tonspur" channel="1" linked="0" mute="0" solo="0" height="150" minimized="0" isSelected="1" rate="44100" gain="1.0" pan="0.0">
+		<waveclip offset="0.00000000">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="118133">
+				<waveblock start="0">
+					<simpleblockfile filename="e00005cd.au" len="65488" min="-0.688457" max="0.462495" rms="0.061731"/>
+				</waveblock>
+				<waveblock start="65488">
+					<simpleblockfile filename="e00003f2.au" len="52645" min="-0.374333" max="0.330781" rms="0.040619"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+		<waveclip offset="2.67875760">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="30038">
+				<waveblock start="0">
+					<simpleblockfile filename="e00003b2.au" len="30038" min="-0.836169" max="0.748768" rms="0.101294"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+	</wavetrack>
+	<wavetrack name="slimy_2" channel="0" linked="1" mute="0" solo="0" height="150" minimized="0" isSelected="0" rate="44100" gain="0.112202" pan="0.0">
+		<waveclip offset="0.03682540">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="16778">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000ac4.au" len="16778" min="-0.435278" max="0.384425" rms="0.03157"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="1">
+				<controlpoint t="0.380430839002" val="1.000000000000"/>
+			</envelope>
+		</waveclip>
+		<waveclip offset="0.52773129">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="16778">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000ac4.au" len="16778" min="-0.435278" max="0.384425" rms="0.03157"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="1">
+				<controlpoint t="0.380430839002" val="1.000000000000"/>
+			</envelope>
+		</waveclip>
+		<waveclip offset="0.94501020">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="16778">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000ac4.au" len="16778" min="-0.435278" max="0.384425" rms="0.03157"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="1">
+				<controlpoint t="0.380430839002" val="1.000000000000"/>
+			</envelope>
+		</waveclip>
+		<waveclip offset="1.50340674">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="16778">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000ac4.au" len="16778" min="-0.435278" max="0.384425" rms="0.03157"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="1">
+				<controlpoint t="0.380430839002" val="1.000000000000"/>
+			</envelope>
+		</waveclip>
+		<waveclip offset="2.01272161">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="16778">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000ac4.au" len="16778" min="-0.435278" max="0.384425" rms="0.03157"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="1">
+				<controlpoint t="0.380430839002" val="1.000000000000"/>
+			</envelope>
+		</waveclip>
+	</wavetrack>
+	<wavetrack name="slimy_2" channel="1" linked="0" mute="0" solo="0" height="150" minimized="0" isSelected="0" rate="44100" gain="0.112202" pan="0.0">
+		<waveclip offset="0.03682540">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="16778">
+				<waveblock start="0">
+					<simpleblockfile filename="e00001f1.au" len="16778" min="-0.462419" max="0.534768" rms="0.030583"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="1">
+				<controlpoint t="0.380430839002" val="1.000000000000"/>
+			</envelope>
+		</waveclip>
+		<waveclip offset="0.52773129">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="16778">
+				<waveblock start="0">
+					<simpleblockfile filename="e00001f1.au" len="16778" min="-0.462419" max="0.534768" rms="0.030583"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="1">
+				<controlpoint t="0.380430839002" val="1.000000000000"/>
+			</envelope>
+		</waveclip>
+		<waveclip offset="0.94501020">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="16778">
+				<waveblock start="0">
+					<simpleblockfile filename="e00001f1.au" len="16778" min="-0.462419" max="0.534768" rms="0.030583"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="1">
+				<controlpoint t="0.380430839002" val="1.000000000000"/>
+			</envelope>
+		</waveclip>
+		<waveclip offset="1.50340674">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="16778">
+				<waveblock start="0">
+					<simpleblockfile filename="e00001f1.au" len="16778" min="-0.462419" max="0.534768" rms="0.030583"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="1">
+				<controlpoint t="0.380430839002" val="1.000000000000"/>
+			</envelope>
+		</waveclip>
+		<waveclip offset="2.01272161">
+			<sequence maxsamples="262144" sampleformat="262159" numsamples="16778">
+				<waveblock start="0">
+					<simpleblockfile filename="e00001f1.au" len="16778" min="-0.462419" max="0.534768" rms="0.030583"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="1">
+				<controlpoint t="0.380430839002" val="1.000000000000"/>
+			</envelope>
+		</waveclip>
+	</wavetrack>
+	<wavetrack name="smith_01" channel="0" linked="1" mute="0" solo="0" height="150" minimized="0" isSelected="0" rate="48000" gain="0.794328" pan="0.0">
+		<waveclip offset="0.07365873">
+			<sequence maxsamples="524288" sampleformat="131073" numsamples="7364">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000349.au" len="7364" min="-0.138397" max="0.135345" rms="0.008388"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+		<waveclip offset="0.57681442">
+			<sequence maxsamples="524288" sampleformat="131073" numsamples="7364">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000349.au" len="7364" min="-0.138397" max="0.135345" rms="0.008388"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+		<waveclip offset="0.98794810">
+			<sequence maxsamples="524288" sampleformat="131073" numsamples="7364">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000349.au" len="7364" min="-0.138397" max="0.135345" rms="0.008388"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+		<waveclip offset="1.56476253">
+			<sequence maxsamples="524288" sampleformat="131073" numsamples="7364">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000349.au" len="7364" min="-0.138397" max="0.135345" rms="0.008388"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+		<waveclip offset="2.07407739">
+			<sequence maxsamples="524288" sampleformat="131073" numsamples="7364">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000349.au" len="7364" min="-0.138397" max="0.135345" rms="0.008388"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+	</wavetrack>
+	<wavetrack name="smith_01" channel="1" linked="0" mute="0" solo="0" height="150" minimized="0" isSelected="0" rate="48000" gain="0.794328" pan="0.0">
+		<waveclip offset="0.07365873">
+			<sequence maxsamples="524288" sampleformat="131073" numsamples="7364">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000117.au" len="7364" min="-0.151154" max="0.129761" rms="0.008019"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+		<waveclip offset="0.57681442">
+			<sequence maxsamples="524288" sampleformat="131073" numsamples="7364">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000117.au" len="7364" min="-0.151154" max="0.129761" rms="0.008019"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+		<waveclip offset="0.98794810">
+			<sequence maxsamples="524288" sampleformat="131073" numsamples="7364">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000117.au" len="7364" min="-0.151154" max="0.129761" rms="0.008019"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+		<waveclip offset="1.56476253">
+			<sequence maxsamples="524288" sampleformat="131073" numsamples="7364">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000117.au" len="7364" min="-0.151154" max="0.129761" rms="0.008019"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+		<waveclip offset="2.07407739">
+			<sequence maxsamples="524288" sampleformat="131073" numsamples="7364">
+				<waveblock start="0">
+					<simpleblockfile filename="e0000117.au" len="7364" min="-0.151154" max="0.129761" rms="0.008019"/>
+				</waveblock>
+			</sequence>
+			<envelope numpoints="0"/>
+		</waveclip>
+	</wavetrack>
+</project>
